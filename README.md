@@ -35,7 +35,7 @@ A secure and user-friendly password generator developed in **Python**. This proj
 ## 📂 Project Structure
 
 ```
-Enterprise-Password-Generator/
+DecodeLabs-Task-3-Enterprise-Password-Generator/
 │
 ├── main.py
 ├── password_generator.py
@@ -53,19 +53,19 @@ Enterprise-Password-Generator/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Enterprise-Password-Generator.git
+git clone https://github.com/ArjuPhogat/DecodeLabs-Task-3-Enterprise-Password-Generator.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd Enterprise-Password-Generator
+cd DecodeLabs-Task-3-Enterprise-Password-Generator
 ```
 
 ### 3. Run the program
 
 ```bash
-python main.py
+py main.py
 ```
 
 ---
